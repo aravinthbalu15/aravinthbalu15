@@ -27,7 +27,6 @@ I enjoy solving **real-world problems using clean code, efficient backend APIs, 
 - 💻 Full Stack Web Developer  
 - 🌱 Currently learning **Advanced Java & Data Structures**  
 - ⚙️ Experienced in **building dynamic admin dashboards and REST APIs**  
-- 🎯 Goal: Become a **Software Engineer in a product-based company**  
 - 📍 Tamil Nadu, India
 
 ---
@@ -49,7 +48,7 @@ I enjoy solving **real-world problems using clean code, efficient backend APIs, 
 | **St Joseph Church Website** | Full stack React + Node.js + MongoDB application with admin dashboard, image/video upload system, Cloudinary integration, and dynamic content management. |
 | **PR Power Website** | Responsive business website built using React with modern UI components and deployment-ready architecture. |
 | **Portfolio Website** | Personal portfolio showcasing projects, skills, and developer profile. |
-| **Food Hack Ecommerce** | Ecommerce application with product listing, UI components, and dynamic frontend features. |
+
 
 ---
 
@@ -75,15 +74,6 @@ I enjoy solving **real-world problems using clean code, efficient backend APIs, 
 
 ---
 
-# 📊 GitHub Stats
-
-<p align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=aravinthbalu15&show_icons=true&theme=tokyonight"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aravinthbalu15&layout=compact&theme=tokyonight"/>
-
-</p>
 
 ---
 
