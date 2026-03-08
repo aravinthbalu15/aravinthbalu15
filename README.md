@@ -14,8 +14,8 @@
 
 ---
 
-### Software Developer | Full-Stack Web Developer  
-🎓 Final Year Engineering Student @ Panimalar Engineering College  
+### Full-Stack Web Developer  
+🎓 Final Year Engineering CSE Student @ Panimalar Engineering College  
 
 I build **scalable full-stack web applications** with modern technologies like **React, Node.js, MongoDB, and Cloudinary**.  
 I enjoy solving **real-world problems using clean code, efficient backend APIs, and modern UI architectures**.
